@@ -1,0 +1,42 @@
+# Rust build output
+/target/
+**/*.rs.bk
+*.pdb
+*.profraw
+rustc-ice-*.txt
+
+# Test and profiling output
+**/mutants.out*/
+*.profdata
+
+# Local app state
+/config.toml
+/playlists.json
+/history.json
+/session.json
+/listenbrainz_queue.json
+/queue.json
+
+# Secrets and local environment
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Nix
+/result
+/result-*
